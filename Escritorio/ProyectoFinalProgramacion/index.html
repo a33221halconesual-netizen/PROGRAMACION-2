@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHSTORE | Tienda de Telefonos</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="encabezado">
+        <div class="logo">TECH<span>STORE</span></div>
+
+        <nav>
+            <a href="#catalogo">Catalogo</a>
+            <a href="#carrito">Mi carrito</a>
+        </nav>
+
+        <div class="icono-carrito">
+            🛒 <span id="contador">0</span>
+        </div>
+    </header>
+
+    <section class="portada">
+        <div class="portada-contenido">
+            <span class="etiqueta">TECNOLOGIA A TU ALCANCE</span>
+            <h1>Encuentra tu<br>proximo <span>smartphone.</span></h1>
+            <p>Los mejores telefonos, marcas y precios en un solo lugar.</p>
+            <a href="#catalogo" class="boton-principal">Explorar catalogo →</a>
+        </div>
+
+   
+    </section>
+
+    <main class="contenedor">
+
+        <section id="catalogo">
+            <div class="titulo-seccion">
+                <div>
+                    <span class="subtitulo">NUESTROS PRODUCTOS</span>
+                    <h2>Catalogo de telefonos</h2>
+                </div>
+                <span class="productos-total">12 PRODUCTOS</span>
+            </div>
+
+            <div class="filtros">
+                <input type="text" id="busqueda" placeholder="Buscar telefono...">
+
+                <select id="categoria">
+                    <option value="todas">Todas las categorias</option>
+                    <option value="Apple">Apple</option>
+                    <option value="Samsung">Samsung</option>
+                    <option value="Xiaomi">Xiaomi</option>
+                </select>
+            </div>
+
+            <div id="catalogo-productos" class="productos"></div>
+            <p id="mensaje-catalogo" class="mensaje"></p>
+        </section>
+
+        <section id="carrito" class="seccion-carrito">
+            <div class="titulo-seccion">
+                <div>
+                    <span class="subtitulo">TUS COMPRAS</span>
+                    <h2>Mi carrito</h2>
+                </div>
+            </div>
+
+            <div class="panel-carrito">
+                <div id="lista-carrito"></div>
+
+                <div class="cupon">
+                    <h3>Codigo de descuento</h3>
+
+                    <div class="cupon-input">
+                        <input type="text" id="codigo-cupon" placeholder="Ingresa tu cupon">
+                        <button data-accion="aplicar">Aplicar</button>
+                    </div>
+
+                    <p id="mensaje-cupon" class="mensaje"></p>
+                </div>
+
+                <div class="totales">
+                    <div>
+                        <span>Descuento</span>
+                        <strong id="descuento">$0.00</strong>
+                    </div>
+
+                    <div class="total-final">
+                        <span>Total a pagar</span>
+                        <strong id="total">$0.00</strong>
+                    </div>
+                </div>
+
+                <button class="boton-finalizar" data-accion="finalizar">
+                    Finalizar pedido →
+                </button>
+
+                <p id="mensaje-pedido" class="mensaje"></p>
+            </div>
+        </section>
+
+        <section class="seccion-resumen">
+            <div class="titulo-seccion">
+                <div>
+                    <span class="subtitulo">CONTROL DE VENTAS</span>
+                    <h2>Resumen por categoria</h2>
+                </div>
+            </div>
+
+            <div id="resumen-categorias" class="tabla-contenedor">
+                <p>Los resultados apareceran al finalizar un pedido.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">TECH<span>STORE</span></div>
+        <p>Tu tienda de tecnologia favorita.</p>
+        <small>© 2026 TECHSTORE - Proyecto escolar</small>
+    </footer>
+
+</body>
+</html>
